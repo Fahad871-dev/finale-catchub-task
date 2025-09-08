@@ -1,0 +1,218 @@
+ .container{
+        padding-top: 5%;
+        width: 1150px;
+        height: 500px;
+        display: flex;
+        margin: 4px 4px 4px 4px;
+        background-color: linear-gradient(135deg, #f0f0f0 0%, #ffffff 100%);
+        align-items: top;
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+    .box1{
+        width: 500px;
+        height: 200px;
+        float: left;
+        align-items: center;
+        text-align: center;
+        padding: 5% 3px 3px 3px;
+        font-family: Arial, Helvetica, Arial, Helvetica, sans-serif;
+        line-height: 1;
+      }
+    
+    
+    .first-logo{
+        height: 130px;
+    }
+    .box2{
+        width: 500px;
+        height: 200px;
+        float: right;
+    }
+    .ios-image{
+        width: 200px;
+        
+}
+    .apple-image{
+        width: 200px;
+        padding-left: 8px;
+    }
+    .playstore-images{
+        padding-top: 80px;
+        align-items: center;
+     
+        
+    }
+    .right-image{
+        height: 550px;
+    }
+
+
+/* second row task*/
+.channels-row {
+
+        width: 1150px;
+        height: 500px;
+        display: flex;
+        margin: 4px 4px 4px 4px;
+        background-color: linear-gradient(to bottom, #F8F8F8, #E0E0E0);
+        align-items: top;
+}
+/*image*/
+
+.phone-images {
+  display: flex;
+  gap: 20px;  
+
+}
+
+.phone-images img {
+/* Adjust based on your image size */
+
+  width: 500px;
+  height: 550px;
+  float: right;
+  padding: 5px;
+}
+
+/* content */
+
+.content {
+  flex: 1; /* Allow content to take space */
+  text-align: right;
+  padding-left: 10%; /* Space between images and text */
+  
+  height: auto;
+  width: 300px;
+  align-content: center;
+  text-align: center;
+  font-family: Arial, Helvetica, Arial, Helvetica, sans-serif;
+  line-height: 1px;
+}
+
+.content h2 {
+  font-size: 2.5em;
+  color: #333;
+  margin: 0 0 10px 0;
+  
+}
+
+.content p {
+  font-size: 1.2em;
+  color: #666;
+  margin: 0;
+}
+
+
+ /*body {
+  margin: 0; Remove default body margin 
+  padding: 0;
+}*/
+
+/* _________third row task__________*/
+
+.row-message{
+  width: 1150px;
+  height: 500px;
+  display: flex;
+  margin: 4px 4px 4px 4px;
+  background-color: linear-gradient(to bottom, #F8F8F8, #E0E0E0);
+  align-items: top;
+  padding-left: 5%;
+  padding-right: 5%;
+}
+.content {
+  flex: 1; /* Allow content to take space */
+  text-align: right;
+  padding-left: 4%; /* Space between images and text */
+  height: auto;
+  width: 500px;
+  align-content: center;
+  text-align: center;
+  font-family:'Arial Narrow', sans-serif, Helvetica, Arial, Helvetica;
+  line-height: 1.5;
+  font-size: 20px;
+}
+
+.message-images {
+  display: flex;
+  gap: 20px; /* Space between  images */
+  height: 500px;
+  width: 500px;
+}
+
+.container .row-message .Message-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+}
+/* forth */
+.complex-content {
+  flex: 1; /* Allow content to take space */
+  text-align: center;
+  /* Space between images and text */
+  height: auto;
+  width: 500px;
+  align-content: center;
+  text-align: center;
+  flex:start;
+  font-family: Arial, Helvetica, Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  padding-top: 10px;
+  padding-right: 10px;
+  
+}
+.future{
+  width: 1200px;
+  display: inline-block;
+  height: 500px;
+  flex-wrap: nowrap;
+  margin: 2px 2px 2px 2px;
+
+}
+.future-image{
+  width: 50%;
+  align-items: center;
+  text-align: center;
+  padding-left: 2%;
+  padding-right: 2%;
+
+}
+.image-future{
+  width: 65%;
+ padding-bottom: 2%;
+ height: 650px;
+}
+.vectot-image{
+  padding-top: 3%;
+}    
+  /* last css */
+  .last-section{
+    padding-top: 10%;
+        width: 1000px;
+        height: 200px;
+        float: center;
+        align-items: center;
+        text-align: center;
+        padding-left: 10%;
+        padding-right: 10%;
+        padding-top: 10%;
+
+  }
+  .second-last{
+        width: 200px;
+         padding-left: 1.5%;
+    }
+    .third-last{
+        width: 200px;
+       
+    }
+    .bottom-img{
+       padding-top: 9px;
+       align-items: center;
+       flex: right center;
+
+        
+    }
+  
+
